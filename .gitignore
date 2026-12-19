@@ -1,0 +1,3 @@
+build/
+*.lno
+qc.asm

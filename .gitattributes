@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.bsp binary
+*.dll binary
+*.pak binary

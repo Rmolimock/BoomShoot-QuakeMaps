@@ -1,0 +1,12 @@
+../build/progs.dat
+../../BoomShoot/src/core.qc
+keys.qc
+rules.qc
+arsenal.qc
+pickups.qc
+brushes.qc
+volumes.qc
+hazards.qc
+scenery.qc
+levels.qc
+creatures.qc
